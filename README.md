@@ -1,6 +1,6 @@
 # Shahid Abbas
 
-**PhD Researcher | AI × Blockchain × IoT Security**
+**Researcher | AI × Blockchain × IoT Security**
 
 Vienna, Austria  
 Email: shahidabbas1260@gmail.com  
